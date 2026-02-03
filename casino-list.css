@@ -1,0 +1,577 @@
+/* ====CASINO LIST SECTION - OPTIMIZED ======== */
+
+/* -------------------SECTION CONTAINER -------------- */
+.casino-list-section {
+    padding: 60px 0;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    position: relative;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ---------- FILTER BAR ---------- */
+.casino-filter-bar {
+    max-width: 1300px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.filter-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    border: 2px solid #e2e8f0;
+    background: white;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: white;
+}
+
+.sort-options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sort-options span {
+    font-weight: 600;
+    color: #475569;
+}
+
+.sort-select {
+    padding: 8px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    color: #475569;
+    font-weight: 500;
+    cursor: pointer;
+    outline: none;
+}
+
+.sort-select:focus {
+    border-color: #2563eb;
+}
+
+/* ---------- CASINO GRID ---------- */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.casino-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* CHANGED: 4 cards per row on desktop */
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* ---------- PRODUCT CARD ---------- */
+:root {
+    --primary-blue: #2563eb;
+    --primary-purple: #7c3aed;
+    --ribbon-color: #f43f5e;
+    --ribbon-dark: #9f1239;
+    --text-slate: #64748b;
+}
+
+.product-card {
+    position: relative;
+    border-radius: 20px;
+    padding: 40px 25px 25px 25px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 2px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 550px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    border-color: #c7d2fe;
+}
+
+/* ANGLE RIBBON - TOP LEFT CORNER */
+.ribbon-wrap {
+    position: absolute;
+    top: 15px;
+    left: -40px;
+    transform: rotate(-45deg);
+    z-index: 20;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ribbon-curve {
+    position: relative;
+    background: var(--ribbon-color);
+    color: white;
+    padding: 6px 40px;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    min-width: 150px;
+}
+
+/* Ribbon tail effect */
+.ribbon-curve::before,
+.ribbon-curve::after {
+    content: '';
+    position: absolute;
+    border-style: solid;
+    bottom: -10px;
+}
+
+.ribbon-curve::before {
+    left: 0;
+    border-width: 10px 10px 0 0;
+    border-color: var(--ribbon-dark) transparent transparent transparent;
+}
+
+.ribbon-curve::after {
+    right: 0;
+    border-width: 10px 0 0 10px;
+    border-color: var(--ribbon-dark) transparent transparent transparent;
+}
+
+/* LOGO CONTAINER WITH DARK BACKGROUND */
+.card-brand-header {
+    text-align: center;
+    margin-bottom: 20px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    border-radius: 12px;
+    padding: 10px;
+    border: 3px solid #334155;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-brand-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.1) 50%,
+        transparent 70%
+    );
+    animation: shine 3s infinite linear;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+.card-brand-header img {
+    height: 100%;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.3));
+    z-index: 2;
+    position: relative;
+}
+
+/* MAIN IMAGES */
+.product-card .main-images {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+    padding: 2px;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #f8fafc, #f1f5f9);
+    border: 1px solid #e2e8f0;
+}
+
+.product-card .main-images img {
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.2));
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .main-images img {
+    transform: scale(1.05);
+}
+
+/* SHOE DETAILS */
+.shoe-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TITLE WRAP */
+.title-wrap {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.shoe_name {
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
+    color: #fff;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* BONUS HIGHLIGHT */
+.bonus-highlight {
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.1), rgba(124, 58, 237, 0.1));
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 2px dashed #2563eb;
+}
+
+.bonus-highlight i {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.bonus-text {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+/* CASINO FEATURES */
+.casino-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    flex-grow: 1;
+}
+
+.casino-features li {
+    font-size: 13px;
+    color: var(--text-slate);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.casino-features li:last-child {
+    border-bottom: none;
+}
+
+.casino-features li i {
+    color: #10b981;
+    font-size: 14px;
+    flex-shrink: 0;
+    background: rgba(16, 185, 129, 0.1);
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* PAYMENT ICONS */
+.payment-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+    padding: 15px 0;
+    border-top: 2px solid #f1f5f9;
+    justify-content: center;
+}
+
+.payment-icons img {
+    width: 40px;
+    height: 28px;
+    object-fit: contain;
+    padding: 4px;
+    background: white;
+    border-radius: 5px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.payment-icons img:hover {
+    transform: translateY(-3px);
+    border-color: #2563eb;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+}
+
+/* CARD ACTIONS */
+.card-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* BUTTON */
+.product-card .button {
+    position: relative;
+    height: 50px;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.button-layer {
+    position: absolute;
+    height: 100%;
+    width: 300%;
+    left: -100%;
+    background: linear-gradient(90deg, var(--primary-blue), var(--primary-purple), var(--primary-blue));
+    transition: 0.4s;
+}
+
+.product-card:hover .button-layer {
+    left: 0;
+}
+
+.product-card .button button {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* VIEW ALL BUTTON */
+.view-all-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.view-all-btn {
+    padding: 14px 40px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+}
+
+.view-all-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 1200px) {
+    .casino-grid {
+        grid-template-columns: repeat(3, 1fr); /* Changed to 3 cards on medium screens */
+    }
+}
+
+@media (max-width: 992px) {
+    .casino-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards on tablets */
+    }
+    
+    .casino-filter-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .ribbon-wrap {
+        top: 12px;
+        left: -35px;
+    }
+    
+    .ribbon-curve {
+        padding: 6px 35px;
+        font-size: 10px;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 768px) {
+    .casino-grid {
+        grid-template-columns: 1fr; /* 1 card on mobile */
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .section-header h2 {
+        font-size: 28px;
+    }
+    
+    .product-card {
+        min-height: 540px;
+        padding: 40px 20px 20px 20px;
+    }
+    
+    .card-brand-header {
+        height: 55px;
+    }
+    
+    .ribbon-wrap {
+        top: 10px;
+        left: -30px;
+    }
+    
+    .ribbon-curve {
+        padding: 5px 30px;
+        min-width: 130px;
+    }
+}
+
+@media (max-width: 480px) {
+    .filter-options {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .sort-options {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .shoe_name {
+        font-size: 14px;
+        padding: 8px 20px;
+    }
+    
+    .product-card {
+        padding: 40px 15px 20px 15px;
+    }
+    
+    .bonus-text {
+        font-size: 14px;
+    }
+    
+    .ribbon-curve {
+        font-size: 9px;
+        padding: 4px 25px;
+        min-width: 120px;
+    }
+}
+/* ============ LOAD MORE & PAGINATION ============ */
+.load-more-btn {
+    padding: 14px 40px;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.2);
+    margin-top: 20px;
+}
+
+.load-more-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(16, 185, 129, 0.3);
+}
+
+.casino-pagination {
+    margin-top: 20px;
+    color: #64748b;
+    font-size: 14px;
+    padding: 10px 20px;
+    background: rgba(37, 99, 235, 0.05);
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.casino-pagination span {
+    font-weight: 700;
+    color: #2563eb;
+}

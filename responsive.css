@@ -1,0 +1,570 @@
+/* HERO SLIDER RESPONSIVE */
+@media (max-width: 1200px) {
+    .hero-slider {
+        height: 300px;
+    }
+    
+    .hero-content {
+        padding: 0 25px;
+        gap: 25px;
+    }
+    
+    .hero-text-column h1 {
+        font-size: clamp(22px, 3vw, 34px);
+    }
+    
+    .hero-main-image {
+        max-height: 260px;
+    }
+    
+    .casino-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-slider {
+        height: 280px;
+    }
+    
+    .hero-content {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+    
+    .hero-text-column {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .hero-text-column p {
+        max-width: 100%;
+        margin: 0 auto 18px;
+    }
+    
+    .hero-images-column {
+        max-width: 450px;
+        height: 180px;
+        margin: 0 auto;
+        padding: 0;
+    }
+    
+    .hero-main-image {
+        max-height: 180px;
+        width: auto;
+    }
+    
+    .slider-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    
+    .slider-arrow.prev {
+        left: 10px;
+    }
+    
+    .slider-arrow.next {
+        right: 10px;
+    }
+    
+    .casino-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .casino-filter-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .filter-options {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        font-size: 13px;
+        padding: 6px 15px;
+    }
+    
+    /* Header responsive */
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        padding: 15px;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        flex-direction: column;
+        gap: 10px;
+        z-index: 1000;
+    }
+    
+    .nav.active {
+        display: flex;
+    }
+    
+    .nav a {
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-align: center;
+        font-size: 14px;
+    }
+    
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .header-actions {
+        gap: 8px;
+    }
+    
+    .btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+    
+    .ribbon-wrap {
+        top: 12px;
+        left: -35px;
+    }
+    
+    .ribbon-curve {
+        padding: 6px 35px;
+        font-size: 10px;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-slider {
+        height: 250px;
+    }
+    
+    .hero-content {
+        padding: 25px 15px;
+        gap: 20px;
+    }
+    
+    .hero-text-column h1 {
+        font-size: clamp(20px, 2.8vw, 28px);
+        margin-bottom: 10px;
+    }
+    
+    .hero-text-column p {
+        font-size: clamp(12px, 1.6vw, 14px);
+        margin-bottom: 15px;
+    }
+    
+    .hero-images-column {
+        height: 160px;
+        max-width: 400px;
+    }
+    
+    .hero-main-image {
+        max-height: 160px;
+    }
+    
+    .hero-btn {
+        padding: 10px 24px;
+        font-size: 13px;
+    }
+    
+    .slider-dots {
+        bottom: 12px;
+        max-width: 180px;
+        padding: 8px 0;
+    }
+    
+    .slider-dot {
+        width: 28px;
+        height: 3px;
+    }
+    
+    .slider-dot.active {
+        transform: scaleY(1.3);
+    }
+    
+    .casino-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .section-header h2 {
+        font-size: 28px;
+    }
+    
+    .product-card {
+        min-height: 540px;
+        padding: 40px 20px 20px 20px;
+    }
+    
+    .card-brand-header {
+        height: 55px;
+    }
+    
+    .ribbon-wrap {
+        top: 10px;
+        left: -30px;
+    }
+    
+    .ribbon-curve {
+        padding: 5px 30px;
+        min-width: 130px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-slider {
+        height: 220px;
+    }
+    
+    .hero-content {
+        padding: 20px 12px;
+        gap: 15px;
+    }
+    
+    .hero-text-column h1 {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    
+    .hero-text-column p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+    
+    .hero-images-column {
+        height: 140px;
+    }
+    
+    .hero-main-image {
+        max-height: 140px;
+    }
+    
+    .hero-btn {
+        padding: 9px 20px;
+        font-size: 12px;
+    }
+    
+    .slider-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+    
+    .slider-arrow.prev {
+        left: 8px;
+    }
+    
+    .slider-arrow.next {
+        right: 8px;
+    }
+    
+    /* Header for mobile */
+    .logo span {
+        font-size: 18px;
+    }
+    
+    .logo img {
+        height: 34px;
+    }
+    
+    .filter-options {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+    
+    .filter-btn {
+        font-size: 12px;
+        padding: 5px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-slider {
+        height: 200px;
+    }
+    
+    .hero-content {
+        padding: 15px 10px;
+        gap: 12px;
+    }
+    
+    .hero-text-column h1 {
+        font-size: 16px;
+    }
+    
+    .hero-text-column p {
+        font-size: 12px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+    
+    .hero-images-column {
+        height: 120px;
+    }
+    
+    .hero-main-image {
+        max-height: 120px;
+        border-radius: 8px;
+    }
+    
+    .slider-dots {
+        bottom: 10px;
+        max-width: 150px;
+        padding: 6px 0;
+    }
+    
+    .slider-dot {
+        width: 24px;
+        height: 2px;
+    }
+    
+    .slider-dot.active {
+        transform: scaleY(1.2);
+    }
+    
+    /* Small screen header adjustments */
+    .header-container {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        gap: 6px;
+    }
+    
+    .logo img {
+        height: 30px;
+    }
+    
+    .logo span {
+        font-size: 16px;
+    }
+    
+    .header-actions {
+        gap: 6px;
+    }
+    
+    .btn {
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+    
+    .casino-filter-bar {
+        padding: 0 15px;
+    }
+    
+    .filter-options {
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+    }
+    
+    .sort-options {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .shoe_name {
+        font-size: 14px;
+        padding: 8px 20px;
+    }
+    
+    .product-card {
+        padding: 40px 15px 20px 15px;
+    }
+    
+    .bonus-text {
+        font-size: 14px;
+    }
+    
+    .ribbon-curve {
+        font-size: 9px;
+        padding: 4px 25px;
+        min-width: 120px;
+    }
+    
+    .view-all-btn {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero-slider {
+        height: 180px;
+    }
+    
+    .hero-text-column {
+        height: 90px;
+        padding: 8px;
+    }
+    
+    .hero-images-column {
+        height: 100px;
+        justify-content: center;
+    }
+    
+    .hero-main-image {
+        max-height: 100px;
+    }
+    
+    .casino-grid {
+        gap: 20px;
+    }
+    
+    .product-card {
+        min-height: 520px;
+    }
+    
+    .card-brand-header {
+        height: 50px;
+    }
+    
+    .main-images {
+        height: 140px;
+    }
+    
+    .ribbon-curve {
+        font-size: 8px;
+        padding: 3px 20px;
+        min-width: 110px;
+    }
+}
+
+/* ADMIN RESPONSIVE */
+@media (max-width: 768px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .casino-table {
+        font-size: 12px;
+    }
+    
+    .payment-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .admin-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal {
+        width: 95%;
+        padding: 15px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* FOOTER RESPONSIVE */
+@media (max-width: 768px) {
+    .footer-top {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-col h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+    
+    .footer-logos {
+        gap: 15px;
+    }
+    
+    .footer-logos img {
+        width: 50px;
+    }
+    
+    .trust-badges {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-logos {
+        gap: 10px;
+    }
+    
+    .footer-logos img {
+        width: 40px;
+    }
+    
+    .trust-badge {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+    
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
+/* PRINT STYLES */
+@media print {
+    .header,
+    .hero-slider,
+    .casino-filter-bar,
+    .view-all-container,
+    .site-footer,
+    .btn-action,
+    .admin-sidebar,
+    .admin-stats,
+    .section-title .btn {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+        padding: 0 !important;
+    }
+    
+    .admin-container,
+    .admin-main {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+    }
+    
+    .casino-table {
+        width: 100% !important;
+        font-size: 12px !important;
+    }
+    
+    .casino-table th {
+        background: #f0f0f0 !important;
+        color: black !important;
+    }
+}
